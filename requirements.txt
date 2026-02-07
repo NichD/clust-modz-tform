@@ -1,0 +1,14 @@
+# Core data science libraries
+numpy>=1.24.0,<2.0.0
+pandas>=2.0.0,<3.0.0
+
+# Statistical analysis
+scipy>=1.10.0,<2.0.0
+
+# Visualization
+matplotlib>=3.7.0,<4.0.0
+seaborn>=0.12.0,<1.0.0
+
+# Jupyter support (optional, if running in Jupyter)
+jupyter>=1.0.0
+ipykernel>=6.0.0
